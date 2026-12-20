@@ -7,7 +7,6 @@ import { ThemeProvider } from '@/components/theme-provider'
 import { Toaster } from '@/components/ui/sonner'
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/next'
-import { StructuredData } from '@/components/structured-data'
 import { SkipToContent } from '@/components/skip-to-content'
 import { cn } from '@/lib/utils'
 import { metadata as siteMetadata } from './metadata'
@@ -46,7 +45,6 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body>
-        <StructuredData />
         <ViewTransitions>
           <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
               <SkipToContent />

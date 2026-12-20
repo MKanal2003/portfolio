@@ -25,7 +25,7 @@ export default function Home() {
         }}
       />
 
-      <main className="flex flex-col gap-20 sm:gap-28">
+      <div className="flex flex-col gap-20 sm:gap-28">
         <Hero />
         <AboutSection />
         <FeaturedProjects />
@@ -35,7 +35,7 @@ export default function Home() {
         <ArchitectureDiagrams />
         <GitHubActivity />
         <ConnectSection />
-      </main>
+      </div>
     </>
   )
 }
