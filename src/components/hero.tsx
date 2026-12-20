@@ -8,7 +8,6 @@ import { IMPACT_STATS, LINK_DESCRIPTIONS } from '@/data/personal'
 import { OpenToWork } from './open-to-work'
 import { Button } from './ui/button'
 import { Clock } from './ui/clock'
-import { ViewsCount } from './views-count'
 
 const SOCIALS = ['GitHub', 'LinkedIn']
 
@@ -110,7 +109,6 @@ export function Hero() {
             <Clock className="tabular-nums" /> (UTC+5:30)
           </span>
         </li>
-        <ViewsCount />
       </ul>
     </section>
   )
