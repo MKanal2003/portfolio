@@ -14,20 +14,21 @@ export const CAREER: CareerEntry[] = [
   {
     company: 'Tata Consultancy Services',
     link: 'https://www.tcs.com',
-    badges: ['TCS BaNCS', 'Bengaluru'],
+    badges: ['TCS BaNCS', 'Bengaluru', 'Star of the Month'],
     jobs: [
       {
-        title: 'Site Reliability & AppOps Engineer (System Engineer)',
-        start: 'Dec 2024',
+        title: 'System Engineer (Linux Production Ops & Release Automation)',
+        start: 'Dec 30, 2024',
         end: 'Present',
         description: [
-          'Incident Response: Led L2/L3 production incident triage and root-cause analysis across Linux (RHEL), Kafka/ZooKeeper, Redis and IBM DB2/Oracle layers for multi-tenant Core Banking and Trade Finance microservices, resolving 250+ live and pre-prod issues while sustaining 99.9% availability.',
-          'Observability: Designed and maintained 10+ Prometheus and Grafana dashboards with role-based access control for engineering and QA teams across regions, cutting incident detection time by 30%.',
-          'Automation: Automated recurring health checks, log collection and environment validation with Python and Shell/Bash, reducing manual operational toil by 25%.',
-          'Release Ownership: Owned twice-weekly application deployments and quarterly major production releases across 4+ global banking client environments, working with Spring Boot backend, QA and DBA teams.',
-          'Middleware & Containers: Administered, deployed and troubleshot Java microservices across RHEL virtual machines and Kubernetes pods on WebLogic, JBoss, Tomcat and Nginx.',
-          'Databases: Executed production SQL changes, backup/restore workflows and connection-pool verification on IBM DB2 and Oracle during scheduled release windows.',
-          'CI/CD & Security: Automated build, security scanning and artifact promotion pipelines with Jenkins, Maven (JAR/WAR), SonarQube, Trivy and JFrog Artifactory, speeding up release readiness by 35%.'
+          'Linux Production Operations: Administered and supported Linux application environments, monitoring services, processes, and runtime health under enterprise access restrictions (including non-sudo service-account workflows).',
+          'Jenkins CI/CD & Release Automation: Created, maintained, and troubleshot Jenkins pipelines and Shell/Bash scripts to automate build, deployment, and validation workflows for JAR/WAR artifacts.',
+          'Messaging & Core Banking Config: Supported Apache Kafka, ZooKeeper, and Kafdrop message queue configurations and operations for a large-scale core banking platform.',
+          'Application Deployment & Middleware: Performed manual and automated Java deployments, restarts, and post-deployment validation across JBoss, Oracle WebLogic, and Apache Tomcat.',
+          'Artifact Management: Managed JAR/WAR artifact retrieval and promotion workflows through JFrog Artifactory across build and deployment environments.',
+          'Database & Release Support: Executed approved SQL operations on IBM DB2, supported release rollback procedures, and coordinated database and application recovery.',
+          'Incident Troubleshooting: Investigated production and deployment incidents through Linux and application log analysis, collaborating with development and DB teams to restore service.',
+          'Recognition: Received Star of the Month recognition for contributions to Linux administration, CI/CD, Git deployments, and production deployment work.'
         ]
       }
     ]
@@ -52,7 +53,7 @@ export const CAREER: CareerEntry[] = [
     jobs: [
       {
         title: 'BCA, Bachelor of Computer Applications',
-        start: '',
+        start: '2021',
         end: '2024',
         description: [
           'Bachelor of Computer Applications, graduated in 2024 with 85%.'
