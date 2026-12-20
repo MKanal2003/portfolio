@@ -114,7 +114,15 @@ export const RESUMES = [
   },
 ]
 
-export function resumePdfUrl(id?: string) {
+export type Resume = (typeof RESUMES)[number]
+
+export function resumePdfUrl(resumeOrId?: Resume | string) {
+  if (!resumeOrId) return CV_URL
+  const id = typeof resumeOrId === 'string' ? resumeOrId : resumeOrId.id
   const match = RESUMES.find((r) => r.id === id)
   return match ? match.file : CV_URL
+}
+
+export function resumeViewUrl(resumeOrId?: Resume | string) {
+  return resumePdfUrl(resumeOrId)
 }
