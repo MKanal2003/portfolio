@@ -1,9 +1,8 @@
-import { ArrowUpRight, GraduationCap } from 'lucide-react'
+import { ArrowUpRight, Award, GraduationCap } from 'lucide-react'
 import { data } from '@/constants'
 import { cn } from '@/lib/utils'
 import { PageHeader } from './section'
 
-/** Emphasises the topic in "Topic: what was done" lines so they can be scanned. */
 function Line({ text }: { text: string }) {
   const at = text.indexOf(': ')
   if (at < 0 || at > 60) return <>{text}</>
@@ -15,7 +14,6 @@ function Line({ text }: { text: string }) {
   )
 }
 
-/** "Tata Consultancy Services" becomes TCS; names that start with one, such as IBM, keep it */
 function monogram(company: string) {
   const words = company.split(' ').filter((word) => /^\w/.test(word))
   return /^[A-Z0-9]+$/.test(words[0]!) ? words[0] : words.map((word) => word[0]).join('')
@@ -24,7 +22,10 @@ function monogram(company: string) {
 export function Career() {
   return (
     <>
-      <PageHeader title="Experience in site reliability, AppOps, and release automation" />
+      <PageHeader title="Experience in DevOps, Linux operations, and release automation">
+        System Engineer at TCS (TCS BaNCS) since December 30, 2024 — focused on CI/CD pipelines,
+        artifact management, middleware deployments, and Kafka/ZooKeeper/Kafdrop operations.
+      </PageHeader>
 
       <ol className="mt-8 space-y-3">
         {data.career.flatMap((entry) =>
@@ -71,35 +72,36 @@ export function Career() {
                             className="inline-flex items-center gap-1 font-medium text-primary hover:underline"
                           >
                             {entry.company}
-                            <ArrowUpRight aria-hidden className="size-4" />
+                            <ArrowUpRight className="size-4" />
                           </a>
                         ) : (
-                          <span className="font-medium text-primary">{entry.company}</span>
+                          <span className="font-medium">{entry.company}</span>
                         )}
-                        <span className="text-muted-foreground">{entry.badges.join(' · ')}</span>
                       </p>
                     </div>
-                    <p
-                      className={cn(
-                        'rounded-full px-4 py-1.5 text-sm font-medium tabular-nums',
-                        current
-                          ? 'bg-primary text-primary-foreground'
-                          : 'bg-tonal text-tonal-foreground'
-                      )}
-                    >
+                    <p className="font-mono text-sm text-muted-foreground tabular-nums">
                       {job.start ? `${job.start} – ${job.end}` : job.end}
                     </p>
                   </div>
-                  <ul className="mt-5 max-w-4xl space-y-3 text-lg">
+
+                  {entry.badges.length > 0 && (
+                    <ul className="mt-4 flex flex-wrap gap-2">
+                      {entry.badges.map((badge) => (
+                        <li
+                          key={badge}
+                          className="inline-flex items-center gap-1.5 rounded-full bg-background/80 px-3 py-1 text-xs font-medium text-foreground"
+                        >
+                          {badge === 'Star of the Month' && <Award className="size-3.5 text-primary" />}
+                          {badge}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+
+                  <ul className="mt-5 list-disc space-y-2.5 pl-5 text-sm leading-relaxed sm:text-base">
                     {job.description.map((line) => (
-                      <li key={line} className="flex gap-3 leading-relaxed text-pretty">
-                        <span
-                          aria-hidden
-                          className="mt-[0.6em] size-1.5 shrink-0 rounded-full bg-primary"
-                        />
-                        <span>
-                          <Line text={line} />
-                        </span>
+                      <li key={line}>
+                        <Line text={line} />
                       </li>
                     ))}
                   </ul>

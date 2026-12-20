@@ -6,103 +6,68 @@ export interface SkillCategory {
 
 export const CATEGORIZED_SKILLS: SkillCategory[] = [
   {
-    category: 'Observability & Reliability',
-    items: [
-      'Prometheus',
-      'Grafana',
-      'OpenTelemetry',
-      'Production Log Analysis',
-      'Incident Triage & RCA',
-      'RBAC Dashboards'
-    ]
-  },
-  {
-    category: 'Middleware & App Servers',
-    items: ['Kafka', 'ZooKeeper', 'Redis', 'WebLogic', 'JBoss', 'Tomcat', 'Nginx']
+    category: 'CI/CD, Build & Artifacts',
+    items: ['Jenkins', 'GitHub Actions', 'Maven', 'Git', 'GitHub', 'JFrog Artifactory']
   },
   {
     category: 'Operating Systems & Scripting',
-    items: ['Linux (RHEL)', 'Windows', 'Python', 'Shell / Bash', 'SQL']
+    items: ['Linux (RHEL)', 'Windows', 'Shell / Bash', 'Python', 'SQL']
   },
   {
-    category: 'Containers & Cloud',
-    items: [
-      'Kubernetes',
-      'Docker',
-      'Podman',
-      'Microsoft Azure (AZ-104)',
-      'AWS (EC2, S3, IAM, VPC)'
-    ]
+    category: 'Middleware & Messaging',
+    items: ['JBoss', 'WebLogic', 'Apache Tomcat', 'Apache Kafka', 'ZooKeeper', 'Kafdrop', 'Redis', 'Nginx']
   },
   {
-    category: 'CI/CD, Build & IaC',
-    items: [
-      'Jenkins',
-      'GitHub Actions',
-      'Maven',
-      'Git',
-      'GitHub',
-      'JFrog Artifactory',
-      'Terraform',
-      'Ansible'
-    ]
+    category: 'Containers & Cloud Labs',
+    items: ['Docker', 'Podman', 'Kubernetes', 'Microsoft Azure (AZ-104)', 'AWS (EC2, S3, IAM, VPC)']
   },
   {
-    category: 'Databases',
-    items: [
-      'IBM DB2',
-      'Oracle Database',
-      'SQL Execution',
-      'Backup & Restore',
-      'Connectivity & Connection Pools'
-    ]
+    category: 'Infrastructure as Code & DevSecOps',
+    items: ['Terraform', 'Ansible', 'Trivy', 'SonarQube']
   },
   {
-    category: 'Security & Code Quality',
-    items: ['Trivy (Container Vulnerability Scanning)', 'SonarQube']
+    category: 'Databases & Observability',
+    items: ['IBM DB2', 'Oracle Database', 'Prometheus', 'Grafana', 'OpenTelemetry', 'Log Analysis & RCA']
   }
 ]
 
 export const SPECIALTIES = [
-  'Site Reliability Engineering',
-  'Production Incident Response & RCA',
-  'Observability (Prometheus & Grafana)',
-  'Release & Deployment Automation',
-  'Kubernetes & Docker',
-  'Linux (RHEL) Operations',
-  'Kafka, Redis & Middleware',
-  'Microsoft Azure Administration'
+  'DevOps Engineering',
+  'Jenkins CI/CD & Release Automation',
+  'Linux Production Operations',
+  'JFrog Artifactory & JAR/WAR Delivery',
+  'Kafka, ZooKeeper & Kafdrop',
+  'JBoss, WebLogic & Tomcat',
+  'Docker, Kubernetes & IaC Labs',
+  'Observability (Prometheus & Grafana)'
 ]
 
-// TECH_STACK maps label to category for backward compatibility across components
 export const TECH_STACK = CATEGORIZED_SKILLS.map((cat) => ({
   label: cat.category,
   items: cat.items
 }))
 
 export const CURRENT_FOCUS = [
-  'Observability with Prometheus & Grafana',
-  'OpenTelemetry',
-  'Kubernetes Operations',
-  'Release Automation',
-  'Container Vulnerability Scanning (Trivy)',
-  'Infrastructure as Code (Terraform)',
-  'Ansible Automation',
-  'Cloud (Azure & AWS)',
+  'Jenkins & GitHub Actions Pipelines',
+  'Docker & Kubernetes Labs',
+  'Terraform & Ansible IaC',
+  'Prometheus & Grafana Telemetry',
+  'Trivy & SonarQube Quality Gates',
+  'AWS & Azure (AZ-104)',
   'MCA at Chandigarh University'
 ]
 
 export const EXPERTISE = [
-  'Production Incident Triage & RCA',
-  'Observability Dashboards (RBAC)',
-  'Linux (RHEL) Administration',
-  'Kafka, ZooKeeper & Redis',
-  'WebLogic, JBoss, Tomcat & Nginx',
-  'Kubernetes & Docker / Podman',
-  'CI/CD (Jenkins, Maven, JFrog)',
-  'SonarQube & Trivy Quality Gates',
-  'IBM DB2 & Oracle Operations',
-  'Python & Shell Automation',
-  'Microsoft Azure (AZ-104)',
-  'Multi-Tenant Banking Releases'
+  'Linux Production Operations',
+  'Jenkins CI/CD Pipelines',
+  'JFrog Artifactory Workflows',
+  'Release & Rollback Management',
+  'Kafka, ZooKeeper & Kafdrop',
+  'JBoss, WebLogic & Tomcat',
+  'IBM DB2 & SQL Operations',
+  'Shell / Bash & Python Scripting',
+  'Docker & Kubernetes Labs',
+  'Terraform & Ansible',
+  'Prometheus & Grafana',
+  'Microsoft Azure (AZ-104)'
 ]

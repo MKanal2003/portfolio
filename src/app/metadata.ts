@@ -1,18 +1,16 @@
-
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title:
-    'Mallikarjuna Kanal | DevOps Engineer & Site Reliability Engineer',
+    'Mallikarjuna Kanal | DevOps Engineer & Release Automation',
 
   description:
-    'Mallikarjuna Kanal is a System Engineer at TCS specializing in Linux administration, Jenkins CI/CD, production deployments, release automation, Bash scripting, application operations and infrastructure monitoring. Exploring DevOps, Cloud and Site Reliability Engineering.',
+    'Mallikarjuna Kanal is a System Engineer at Tata Consultancy Services (TCS BaNCS) specializing in Linux production operations, Jenkins CI/CD, JFrog Artifactory, middleware deployments, Kafka/ZooKeeper/Kafdrop, and DevOps automation.',
 
   keywords: [
     'Mallikarjuna Kanal',
     'DevOps Engineer',
-    'Site Reliability Engineer',
-    'SRE Engineer',
+    'Release Automation Engineer',
     'Platform Engineer',
     'Cloud DevOps Engineer',
     'Linux Administration',
@@ -27,11 +25,15 @@ export const metadata: Metadata = {
     'Production Deployment',
     'Application Support',
     'Application Operations',
-    'Incident Management',
+    'Incident Triage',
     'Production Troubleshooting',
     'JBoss',
     'WebLogic',
     'Apache Tomcat',
+    'Apache Kafka',
+    'ZooKeeper',
+    'Kafdrop',
+    'IBM DB2',
     'SQL',
     'Docker',
     'Kubernetes',
@@ -45,10 +47,7 @@ export const metadata: Metadata = {
     'DevOps Portfolio'
   ],
 
-  authors: [
-    { name: 'Mallikarjuna Kanal' }
-  ],
-
+  authors: [{ name: 'Mallikarjuna Kanal' }],
   creator: 'Mallikarjuna Kanal',
   publisher: 'Mallikarjuna Kanal',
 
@@ -58,54 +57,41 @@ export const metadata: Metadata = {
     telephone: false
   },
 
-  metadataBase: new URL(
-    'https://mallikarjuna-kanal.vercel.app'
-  ),
+  metadataBase: new URL('https://mallikarjuna-kanal.vercel.app'),
 
   alternates: {
     canonical: '/'
   },
 
   openGraph: {
-    title:
-      'Mallikarjuna Kanal | DevOps Engineer & SRE',
-
+    title: 'Mallikarjuna Kanal | DevOps Engineer',
     description:
-      'DevOps and Site Reliability Engineering portfolio showcasing Linux administration, Jenkins CI/CD, release automation, production deployments, infrastructure monitoring and cloud-native projects.',
-
+      'DevOps engineering portfolio showcasing Linux production operations, Jenkins CI/CD, JFrog Artifactory, Kafka/ZooKeeper/Kafdrop, release automation, and cloud-native labs.',
     url: 'https://mallikarjuna-kanal.vercel.app',
-
-    siteName: 'Mallikarjuna Kanal | Professional Portfolio',
-
+    siteName: 'Mallikarjuna Kanal | DevOps Portfolio',
     images: [
       {
         url: '/opengraph-image.png',
         width: 1200,
         height: 630,
-        alt: 'Mallikarjuna Kanal - DevOps and SRE Portfolio'
+        alt: 'Mallikarjuna Kanal - DevOps Engineer Portfolio'
       }
     ],
-
     locale: 'en_US',
     type: 'website'
   },
 
   twitter: {
     card: 'summary_large_image',
-
-    title:
-      'Mallikarjuna Kanal | DevOps Engineer & SRE',
-
+    title: 'Mallikarjuna Kanal | DevOps Engineer',
     description:
-      'Linux | Jenkins | CI/CD | Release Automation | Docker | Kubernetes | Cloud | Site Reliability Engineering.',
-
+      'Linux | Jenkins | CI/CD | JFrog Artifactory | Kafka & Kafdrop | Release Automation | Docker | Kubernetes | Cloud.',
     images: ['/opengraph-image.png']
   },
 
   robots: {
     index: true,
     follow: true,
-
     googleBot: {
       index: true,
       follow: true,

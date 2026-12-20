@@ -1,6 +1,6 @@
 # Mallikarjuna Kanal, Portfolio
 
-Next.js portfolio for a Site Reliability & AppOps Engineer.
+Next.js portfolio for a DevOps Engineer.
 
 ## Edit your content
 - `src/data/personal.ts`: name, bio, links, stats, resume

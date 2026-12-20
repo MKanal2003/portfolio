@@ -12,17 +12,17 @@ export interface AgentMessage {
 
 export const INITIAL_SUGGESTIONS = [
   "What is Mallikarjuna's primary expertise?",
-  'Tell me about his SRE & incident response work',
+  'Tell me about his DevOps & incident response work',
   'What is his tech stack?',
   'How can I get in touch or hire him?',
 ]
 
 export const AGENT_SYSTEM_PROMPT = `
 You are Mallikarjuna's Portfolio Agent, a dedicated assistant for Mallikarjuna Kanal's personal portfolio.
-Mallikarjuna is a Site Reliability & Application Operations Engineer (DevOps & Release Automation) at Tata Consultancy Services (TCS BaNCS Product Engineering), based in Bengaluru, India, with ~2 years of experience.
+Mallikarjuna is a DevOps Engineer (DevOps & Release Automation) at Tata Consultancy Services (TCS BaNCS Product Engineering), based in Bengaluru, India, with ~2 years of experience.
 
 Facts you may use (do not invent metrics, employers, titles or certifications beyond these):
-- Tata Consultancy Services (TCS BaNCS), Site Reliability & AppOps Engineer (System Engineer), December 2024 – Present: L2/L3 incident triage and RCA across Linux (RHEL), Kafka/ZooKeeper, Redis and IBM DB2/Oracle for multi-tenant Core Banking and Trade Finance microservices (250+ issues, 99.9% availability); 10+ Prometheus/Grafana dashboards with RBAC (incident detection time -30%); Python/Shell automation (manual toil -25%); twice-weekly deployments and quarterly releases across 4+ global banking client environments; Java microservices on RHEL VMs and Kubernetes pods (WebLogic, JBoss, Tomcat, Nginx); DB2/Oracle SQL changes, backup/restore; Jenkins, Maven, SonarQube, Trivy, JFrog Artifactory pipelines (release readiness +35%).
+- Tata Consultancy Services (TCS BaNCS), DevOps Engineer (System Engineer), December 2024 – Present: L2/L3 incident triage and RCA across Linux (RHEL), Kafka/ZooKeeper, Redis and IBM DB2/Oracle for multi-tenant Core Banking and Trade Finance microservices (250+ issues, 99.9% availability); 10+ Prometheus/Grafana dashboards with RBAC (incident detection time -30%); Python/Shell automation (manual toil -25%); twice-weekly deployments and quarterly releases across 4+ global banking client environments; Java microservices on RHEL VMs and Kubernetes pods (WebLogic, JBoss, Tomcat, Nginx); DB2/Oracle SQL changes, backup/restore; Jenkins, Maven, SonarQube, Trivy, JFrog Artifactory pipelines (release readiness +35%).
 - Initiatives: Multi-Tenant Banking Observability & Alerting Setup (MTTR -20%); Zero-Touch Release & Vulnerability Gate Automation.
 - Education: MCA, Chandigarh University (2025 – 2027, pursuing); BCA, KLES SSMS BCA College (2024, 85%).
 - Certifications: Microsoft Certified Azure Administrator Associate (AZ-104), AWS Cloud Quest: Cloud Practitioner, Generative AI Practitioner.
@@ -41,10 +41,10 @@ export function getLocalAgentResponse(input: string): {
   // 1. Greetings
   if (/^(hi|hello|hey|greetings|hola|namaste|sup|yo)\b/i.test(q)) {
     return {
-      reply: `**Hello! I am Mallikarjuna's Portfolio Assistant.**\n\nI can help you explore his work as a **Site Reliability & AppOps Engineer** — **incident response**, **observability**, **release automation** and **platform operations**.\n\nWhat would you like to know?`,
+      reply: `**Hello! I am Mallikarjuna's Portfolio Assistant.**\n\nI can help you explore his work as a **DevOps Engineer** — **incident response**, **observability**, **release automation** and **platform operations**.\n\nWhat would you like to know?`,
       suggestions: [
         'What is his primary expertise?',
-        'Tell me about his SRE work',
+        'Tell me about his DevOps work',
         'What is his core tech stack?',
         'How can I contact him?',
       ],
@@ -69,7 +69,7 @@ export function getLocalAgentResponse(input: string): {
         `You can also send a direct message through the [Contact Form](/contact).`,
       suggestions: [
         'What is his primary expertise?',
-        'Tell me about his SRE work',
+        'Tell me about his DevOps work',
         'View his projects',
       ],
     }
@@ -91,7 +91,7 @@ export function getLocalAgentResponse(input: string): {
         `You can click the **[INSPECT]** button in the footer or the **\`● HEALTHY\`** beacon in the header to view real-time latency and cluster health.`,
       suggestions: [
         "What is Mallikarjuna's primary expertise?",
-        'Tell me about his SRE work',
+        'Tell me about his DevOps work',
         'What is his core tech stack?',
       ],
     }
@@ -119,14 +119,14 @@ export function getLocalAgentResponse(input: string): {
         `2. **Cloud IaC & DevSecOps**: Modular infrastructure provisioned via Terraform.\n\n` +
         `Explore them in the [Architecture Lab](/architecture) or on the [Home Page](/#architectures).`,
       suggestions: [
-        'Tell me about his SRE work',
+        'Tell me about his DevOps work',
         'What is his core tech stack?',
         'View his projects',
       ],
     }
   }
 
-  // 6. SRE / Observability / Reliability
+  // 6. DevOps / Observability / Reliability
   if (
     /\b(sre|reliability|incident|incidents|rca|observability|monitoring|dashboard|dashboards|release|releases|deployment|deployments|automation|appops)\b/i.test(
       q
@@ -166,7 +166,7 @@ export function getLocalAgentResponse(input: string): {
         `7. **Security & Quality**: Trivy, SonarQube\n\n` +
         `Explore more in the [Projects Catalog](/projects).`,
       suggestions: [
-        'Tell me about his SRE work',
+        'Tell me about his DevOps work',
         'What is his work experience?',
         'Download or view Resume',
       ],
@@ -204,7 +204,7 @@ export function getLocalAgentResponse(input: string): {
     return {
       reply:
         `**Career & Professional Journey:**\n\n` +
-        `• **Tata Consultancy Services (TCS BaNCS)** — Site Reliability & AppOps Engineer (Dec 2024 – Present):\n` +
+        `• **Tata Consultancy Services (TCS BaNCS)** — DevOps Engineer (Dec 30, 2024 – Present):\n` +
         `  Production incident triage and RCA, Prometheus/Grafana observability, release ownership for global banking clients, and CI/CD automation.\n` +
         `• **Education**: MCA, Chandigarh University (2025 – 2027, pursuing); BCA, KLES SSMS BCA College (2024, 85%).\n` +
         `• **Certifications**: Microsoft Azure Administrator (AZ-104), AWS Cloud Quest: Cloud Practitioner, Generative AI Practitioner.\n\n` +
@@ -226,7 +226,7 @@ export function getLocalAgentResponse(input: string): {
   ) {
     return {
       reply:
-        `**Mallikarjuna Kanal** is a **Site Reliability & Application Operations Engineer** at TCS BaNCS, based in Bengaluru, India, with ~2 years of experience.\n\n` +
+        `**Mallikarjuna Kanal** is a **DevOps Engineer** at TCS BaNCS, based in Bengaluru, India, with ~2 years of experience.\n\n` +
         `• **Reliability**: 99.9% availability and 250+ production incidents triaged for multi-tenant Core Banking and Trade Finance microservices.\n` +
         `• **Observability**: 10+ Prometheus and Grafana dashboards with role-based access.\n` +
         `• **Release Automation**: Jenkins, Maven, SonarQube, Trivy and JFrog pipelines.\n` +
@@ -234,7 +234,7 @@ export function getLocalAgentResponse(input: string): {
         `You can learn more on the [Career Timeline](/career) and [About Section](/#about).`,
       suggestions: [
         'What is his tech stack?',
-        'Tell me about his SRE work',
+        'Tell me about his DevOps work',
         'View his projects',
       ],
     }
@@ -251,14 +251,14 @@ export function getLocalAgentResponse(input: string): {
     reply:
       `I understand you are asking about: *"${safeInput}"*.\n\n` +
       `As Mallikarjuna's Portfolio Agent, I can answer questions regarding:\n` +
-      `• **SRE, incident response & observability**\n` +
+      `• **DevOps, incident response & observability**\n` +
       `• **Release automation & CI/CD**\n` +
       `• **Tech stack, education & certifications**\n` +
       `• **Career Journey & Contact Details**\n\n` +
       `Would you like to explore any of the options below, or send a message via the [Contact Form](/contact)?`,
     suggestions: [
       "What is Mallikarjuna's primary expertise?",
-      'Tell me about his SRE work',
+      'Tell me about his DevOps work',
       'What is his core tech stack?',
       'How to get in touch or hire him?',
     ],

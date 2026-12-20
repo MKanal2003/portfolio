@@ -259,7 +259,7 @@ spec:
       },
       {
         id: 'observability',
-        label: 'Telemetry & SRE Stack',
+        label: 'Telemetry & DevOps Stack',
         category: 'Monitoring',
         protocol: 'PromQL / OTLP',
         tech: ['Prometheus', 'Grafana', 'Loki'],
@@ -351,7 +351,7 @@ spec:
       },
       {
         step: 6,
-        title: 'Telemetry & SRE Health Telemetry',
+        title: 'Telemetry & DevOps Health Telemetry',
         fromNodeId: 'workloads',
         activeNodeId: 'observability',
         action: 'OTel Tracing & Prometheus Scraping',

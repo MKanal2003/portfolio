@@ -44,11 +44,11 @@ export function Footer() {
         <section className="panel grid gap-10 rounded-3xl p-6 sm:p-10 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-14 lg:p-12">
           <div>
             <h2 className="text-3xl leading-[1.08] font-semibold sm:text-5xl">
-              Hiring an SRE, or need a steadier release pipeline?
+              Hiring a DevOps Engineer, or need a steadier release pipeline?
             </h2>
             <p className="mt-5 max-w-2xl text-lg text-muted-foreground">
               I keep multi-tenant banking microservices available, observable and releasing
-              smoothly. Open to Site Reliability, DevOps and Release Automation roles.
+              smoothly. Open to DevOps Engineer, CI/CD Release Automation, and Platform Engineering roles.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Button asChild>

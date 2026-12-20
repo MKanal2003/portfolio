@@ -1,7 +1,6 @@
 import { GitHubIcon } from '@/components/icons/github'
 import { LinkedInIcon } from '@/components/icons/linkedin'
-import { TelegramIcon } from '@/components/icons/telegram'
-import { FileTextIcon, LinkIcon, MailIcon } from 'lucide-react'
+import { FileTextIcon, MailIcon } from 'lucide-react'
 
 export const AVATAR = {
   name: 'Mallikarjuna',
@@ -9,26 +8,24 @@ export const AVATAR = {
 }
 
 export const ABOUT = {
-  role: 'Site Reliability & Application Operations Engineer • DevOps & Release Automation',
+  role: 'DevOps Engineer • Linux Production Operations & CI/CD Release Automation',
   roles: [
-    'Site Reliability Engineer',
-    'AppOps Engineer',
     'DevOps Engineer',
-    'Release Automation',
+    'Linux Production Ops',
+    'CI/CD & Release Automation',
+    'AppOps Engineer',
   ],
   headline:
-    'Keeping multi-tenant core banking and trade finance microservices available, observable and releasing smoothly.',
+    'Automating CI/CD pipelines, Linux application deployments, and core banking release workflows.',
   title:
-    'Site Reliability & Application Operations Engineer • DevOps & Release Automation. Based in Bengaluru, India.',
-  description: `Keeping multi-tenant core banking and trade finance microservices available, observable and releasing smoothly.
+    'System Engineer at TCS (TCS BaNCS) • DevOps Engineer in Bengaluru, India.',
+  description: `System Engineer at Tata Consultancy Services (TCS BaNCS) since December 30, 2024, working in Linux production operations, CI/CD pipelines, release management, and messaging infrastructure.
 
-Site Reliability: Site Reliability and Application Operations Engineer at Tata Consultancy Services (TCS BaNCS Product Engineering) with ~2 years of experience sustaining 99.9% availability for multi-tenant Core Banking and Trade Finance microservices, with 250+ production incidents triaged.
+Delivery & Automation: Build, maintain, and troubleshoot Jenkins pipelines, Shell/Bash scripts, and JFrog Artifactory workflows for JAR/WAR artifacts across enterprise middleware (JBoss, Oracle WebLogic, Apache Tomcat).
 
-Observability: I have built 10+ Prometheus and Grafana dashboards with role-based access for engineering and QA teams across regions, which cut incident detection time by 30%.
+Messaging & Data: Support Apache Kafka, ZooKeeper, and Kafdrop message queue configurations alongside approved SQL operations and rollback workflows on IBM DB2.
 
-Automation & Releases: I cut manual operational toil by 25% with Python and Shell/Bash automation, own twice-weekly deployments and quarterly major releases across 4+ global banking client environments, and run Jenkins, Maven, SonarQube, Trivy and JFrog pipelines that sped up release readiness by 35%.
-
-Platform & Data: Linux (RHEL), Kubernetes, Docker, Kafka, Redis, WebLogic, JBoss, Tomcat and Nginx, plus IBM DB2 and Oracle databases. Microsoft Certified Azure Administrator (AZ-104).`,
+Independent Labs & Cloud: Hands-on DevOps engineering with Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Prometheus, Grafana, AWS, and Microsoft Azure (AZ-104).`,
 }
 
 export const LINKS = [
@@ -54,76 +51,70 @@ export const LINKS = [
   },
 ]
 
-/** Four capability pillars shown on the home page. */
 export const PILLARS = [
   {
-    id: 'reliability',
-    kicker: 'Reliability',
-    title: 'Incident Response',
+    id: 'cicd-releases',
+    kicker: 'Delivery',
+    title: 'Jenkins CI/CD & Artifacts',
     description:
-      'L2/L3 production triage and root-cause analysis across Linux, Kafka, Redis and database layers, sustaining 99.9% availability for banking microservices.',
-    tags: ['RCA', 'Kafka', 'RHEL'],
+      'Pipelines, JAR/WAR promotion, Git release branching, and JFrog Artifactory workflows for repeatable banking deployments.',
+    tags: ['Jenkins', 'Artifactory', 'Git'],
+    icon: 'pipeline',
+  },
+  {
+    id: 'linux-ops',
+    kicker: 'Operations',
+    title: 'Linux & Middleware Ops',
+    description:
+      'Production support across Linux service accounts, JBoss, WebLogic, and Tomcat with disciplined rollback and log triage.',
+    tags: ['Linux', 'JBoss', 'WebLogic'],
+    icon: 'server',
+  },
+  {
+    id: 'messaging-db',
+    kicker: 'Messaging',
+    title: 'Kafka & DB2 Workflows',
+    description:
+      'Core banking queue operations with Kafka, ZooKeeper, and Kafdrop plus approved SQL execution and recovery.',
+    tags: ['Kafka', 'ZooKeeper', 'IBM DB2'],
     icon: 'network',
   },
   {
-    id: 'observability',
-    kicker: 'Observability',
-    title: 'Monitoring & Dashboards',
+    id: 'cloud-labs',
+    kicker: 'Cloud Labs',
+    title: 'Containers & IaC',
     description:
-      'Prometheus and Grafana dashboards with role-based access, persistent container log volumes and production log analysis that shorten detection and resolution time.',
-    tags: ['Prometheus', 'Grafana', 'OpenTelemetry'],
-    icon: 'sparkles',
+      'Independent DevOps builds using Docker, Kubernetes, Terraform, Ansible, Prometheus, Grafana, AWS, and Azure.',
+    tags: ['Docker', 'Kubernetes', 'Terraform'],
+    icon: 'cloud',
   },
-  {
-    id: 'releases',
-    kicker: 'Release Automation',
-    title: 'CI/CD & Delivery',
-    description:
-      'Jenkins, Maven, SonarQube, Trivy and JFrog pipelines with Git delivery branching for twice-weekly deployments and quarterly production releases.',
-    tags: ['Jenkins', 'Trivy', 'JFrog'],
-    icon: 'layers',
-  },
-  {
-    id: 'platform',
-    kicker: 'Platform',
-    title: 'Containers & Middleware',
-    description:
-      'Java microservices on RHEL VMs and Kubernetes pods across WebLogic, JBoss, Tomcat and Nginx, with Docker and Podman, plus DB2 and Oracle operations.',
-    tags: ['Kubernetes', 'Docker', 'DB2'],
-    icon: 'cpu',
-  },
-] as const
+]
 
-/** Headline metrics pulled from the longer About copy. */
 export const IMPACT_STATS = [
-  { value: '99.9%', label: 'Availability sustained' },
-  { value: '250+', label: 'Production incidents triaged' },
-  { value: '10+', label: 'Grafana dashboards built' },
-  { value: '35%', label: 'Faster release readiness' },
-] as const
+  { label: 'TCS BaNCS', value: 'Dec 2024 – Present' },
+  { label: 'Recognition', value: 'Star of the Month' },
+  { label: 'Core Stack', value: 'Linux · Jenkins · Kafka' },
+]
 
-/** Short descriptions for the social links shown on the home page. */
 export const LINK_DESCRIPTIONS: Record<string, string> = {
-  GitHub: 'Code & projects',
-  LinkedIn: 'Professional timeline & network',
-  Resume: 'SRE & AppOps resume (PDF)',
+  GitHub: 'Repositories, automation scripts, and DevOps labs',
+  LinkedIn: 'Professional experience and network',
+  Resume: 'Downloadable CV / Resume PDF',
+  Email: 'Direct email inquiry',
 }
 
-/** Resume PDF shipped in /public. */
+export const CV_URL = '/Mallikarjuna_Kanal_Resume.pdf'
+
 export const RESUMES = [
   {
-    id: 'sre-appops',
-    label: 'SRE & AppOps Engineer',
-    hint: 'Reliability · Observability · Release automation',
+    id: 'devops',
+    label: 'DevOps Engineer Resume',
+    hint: 'CI/CD · Linux Ops · Release Automation',
     file: '/Mallikarjuna_Kanal_Resume.pdf',
   },
-] as const
+]
 
-export type Resume = (typeof RESUMES)[number]
-
-export const resumePdfUrl = (r: Resume) => r.file
-
-export const resumeViewUrl = (r: Resume) => r.file
-
-/** Resume used as the "full CV" link. */
-export const CV_URL = '/Mallikarjuna_Kanal_Resume.pdf'
+export function resumePdfUrl(id?: string) {
+  const match = RESUMES.find((r) => r.id === id)
+  return match ? match.file : CV_URL
+}

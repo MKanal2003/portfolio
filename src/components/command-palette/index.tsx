@@ -97,7 +97,7 @@ export function CommandPalette() {
       } else if (cmd === 'cat' || cmd === 'cat about.txt' || cmd === 'about') {
         output = (
           <div className="space-y-1.5 text-sm text-muted-foreground">
-            <p className="font-semibold text-foreground">Mallikarjuna Kanal • Site Reliability & AppOps Engineer</p>
+            <p className="font-semibold text-foreground">Mallikarjuna Kanal • DevOps Engineer</p>
             <p>Keeping multi-tenant banking microservices available, observable and releasing smoothly.</p>
             <p>Specialties: Incident triage & RCA, Prometheus/Grafana observability, Kubernetes, Docker, Jenkins release automation, Linux (RHEL).</p>
             <p>Based in Bengaluru, India (IST / UTC+5:30).</p>

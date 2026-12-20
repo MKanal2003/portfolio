@@ -19,9 +19,9 @@ export function Contact() {
 
   return (
     <>
-      <PageHeader title="Let’s keep your systems reliable">
-        Open to Site Reliability, DevOps and Release Automation roles, and to collaborations on
-        observability and delivery automation.
+      <PageHeader title="Let’s build reliable delivery pipelines">
+        Open to DevOps Engineer, CI/CD Release Automation, and Platform Engineering roles, plus
+        hands-on infrastructure collaborations.
       </PageHeader>
 
       <div className="mt-8 grid max-w-2xl items-start gap-4">
