@@ -1,0 +1,34 @@
+import { Bot, RotateCcw, X } from 'lucide-react'
+import { IconTile } from '../section'
+import { Button } from '../ui/button'
+
+interface AgentHeaderProps {
+  onReset: () => void
+  onClose: () => void
+}
+
+export function AgentHeader({ onReset, onClose }: AgentHeaderProps) {
+  return (
+    <div className="flex shrink-0 items-center gap-3 border-b border-border p-3 pl-4">
+      <IconTile icon={Bot} />
+      <div className="min-w-0 flex-1">
+        <h2 className="truncate font-semibold">Mallikarjuna&apos;s agent</h2>
+        <p className="truncate text-sm text-muted-foreground">Ask about my work and skills</p>
+      </div>
+      <div className="flex shrink-0">
+        <Button
+          variant="ghost"
+          size="icon-round"
+          onClick={onReset}
+          aria-label="Start a new chat"
+          title="New chat"
+        >
+          <RotateCcw />
+        </Button>
+        <Button variant="ghost" size="icon-round" onClick={onClose} aria-label="Close agent">
+          <X />
+        </Button>
+      </div>
+    </div>
+  )
+}
