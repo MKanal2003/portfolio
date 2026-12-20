@@ -1,9 +1,30 @@
-import { ChevronDown, Cpu, Layers, Network, Sparkles } from 'lucide-react'
+import { ChevronDown, Cpu, Layers, Network, Sparkles, type LucideIcon } from 'lucide-react'
 import { Section, SectionLink, Tags } from '@/components/section'
 import { data } from '@/constants'
 import { PILLARS } from '@/data/personal'
 
-const PILLAR_ICONS = { layers: Layers, cpu: Cpu, network: Network, sparkles: Sparkles } as const
+const PILLAR_ICONS = {
+  layers: Layers,
+  cpu: Cpu,
+  network: Network,
+  sparkles: Sparkles,
+} satisfies Record<string, LucideIcon>
+
+function resolvePillarIcon(icon: string): LucideIcon {
+  if (icon in PILLAR_ICONS) {
+    return PILLAR_ICONS[icon as keyof typeof PILLAR_ICONS]
+  }
+  switch (icon) {
+    case 'pipeline':
+      return Layers
+    case 'server':
+      return Cpu
+    case 'cloud':
+      return Sparkles
+    default:
+      return Network
+  }
+}
 
 /** Splits "Topic: details" so the topic can be emphasised. */
 function Paragraph({ text }: { text: string }) {
@@ -70,7 +91,7 @@ export function AboutSection() {
 
       <div className="tone-cycle mt-2 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
         {PILLARS.map((pillar) => {
-          const Icon = PILLAR_ICONS[pillar.icon]
+          const Icon = resolvePillarIcon(pillar.icon)
           return (
             <div key={pillar.id} className="flex flex-col p-6">
               <div className="flex items-start justify-between gap-3">
