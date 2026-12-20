@@ -1,48 +1,98 @@
+
+const BASE_URL = 'https://mallikarjuna-kanal.vercel.app'
+
 interface StructuredDataProps {
-  type: 'Person' | 'WebSite' | 'Organization'
+  type: 'Person' | 'WebSite'
   data: Record<string, unknown>
 }
 
-export function generateStructuredData({ type, data }: StructuredDataProps) {
-  const baseSchema = {
+export function generateStructuredData({
+  type,
+  data,
+}: StructuredDataProps) {
+  return {
     '@context': 'https://schema.org',
     '@type': type,
-    ...data
+    ...data,
   }
-
-  return baseSchema
 }
 
 export function getPersonSchema() {
   return generateStructuredData({
     type: 'Person',
     data: {
+      '@id': `${BASE_URL}/#person`,
       name: 'Mallikarjuna Kanal',
-      jobTitle: 'Site Reliability & AppOps Engineer',
-      url: 'https://mallikarjunakanal.vercel.app',
-      sameAs: [
-        'https://github.com/MKanal2003',
-        'https://linkedin.com/in/mallikarjuna-kanal'
-      ],
+      url: BASE_URL,
+
+      jobTitle: 'System Engineer | DevOps & Site Reliability Engineering',
+
+      description:
+        'System Engineer at Tata Consultancy Services with experience in Linux administration, Jenkins CI/CD, production deployments, application operations, release automation and infrastructure monitoring.',
+
       email: 'mkanal2023@gmail.com',
+
       address: {
         '@type': 'PostalAddress',
         addressLocality: 'Bengaluru',
-        addressCountry: 'IN'
+        addressRegion: 'Karnataka',
+        addressCountry: 'IN',
       },
+
+      worksFor: {
+        '@type': 'Organization',
+        name: 'Tata Consultancy Services',
+        url: 'https://www.tcs.com/',
+      },
+
+      sameAs: [
+        'https://github.com/MKanal2003',
+        'https://www.linkedin.com/in/mallikarjuna-kanal',
+      ],
+
       knowsAbout: [
+        'DevOps Engineering',
         'Site Reliability Engineering',
-        'Incident Response',
-        'Observability',
+        'Application Operations',
+        'Linux Administration',
+        'Red Hat Enterprise Linux',
+        'Jenkins',
+        'CI/CD Automation',
+        'Git',
+        'GitHub',
+        'JFrog Artifactory',
+        'Maven',
+        'Bash Scripting',
+        'Python Automation',
+        'Shell Scripting',
+        'Production Deployment',
+        'Release Management',
+        'Incident Management',
+        'Root Cause Analysis',
+        'Application Monitoring',
         'Prometheus',
         'Grafana',
-        'Kubernetes',
         'Docker',
-        'Jenkins',
-        'Linux',
-        'Microsoft Azure'
-      ]
-    }
+        'Kubernetes',
+        'AWS',
+        'Microsoft Azure',
+        'Terraform',
+        'Ansible',
+        'WebLogic',
+        'JBoss',
+        'Apache Tomcat',
+        'IBM DB2',
+        'Oracle Database',
+        'Container Security',
+        'Trivy',
+        'SonarQube',
+      ],
+
+      alumniOf: {
+        '@type': 'CollegeOrUniversity',
+        name: 'Chandigarh University',
+      },
+    },
   })
 }
 
@@ -50,29 +100,33 @@ export function getWebSiteSchema() {
   return generateStructuredData({
     type: 'WebSite',
     data: {
-      name: 'Mallikarjuna Kanal Portfolio',
-      url: 'https://mallikarjunakanal.vercel.app',
+      '@id': `${BASE_URL}/#website`,
+      name: 'Mallikarjuna Kanal | Professional Portfolio',
+      alternateName: 'Mallikarjuna Kanal DevOps Portfolio',
+      url: BASE_URL,
+
       description:
-        'Site Reliability and AppOps Engineer focused on observability, incident response and release automation.',
+        'Professional portfolio of Mallikarjuna Kanal, showcasing DevOps engineering, Site Reliability Engineering, Linux administration, CI/CD automation, infrastructure monitoring and cloud-native projects.',
+
+      inLanguage: 'en-IN',
+
       publisher: {
-        '@type': 'Person',
-        name: 'Mallikarjuna Kanal'
-      }
-    }
+        '@id': `${BASE_URL}/#person`,
+      },
+
+      author: {
+        '@id': `${BASE_URL}/#person`,
+      },
+    },
   })
 }
 
-export function getOrganizationSchema() {
-  return generateStructuredData({
-    type: 'Organization',
-    data: {
-      name: 'Mallikarjuna Kanal Portfolio',
-      url: 'https://mallikarjunakanal.vercel.app',
-      logo: 'https://mallikarjunakanal.vercel.app/logo.svg',
-      sameAs: [
-        'https://github.com/MKanal2003',
-        'https://linkedin.com/in/mallikarjuna-kanal'
-      ]
-    }
-  })
+export function getStructuredData() {
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      getPersonSchema(),
+      getWebSiteSchema(),
+    ],
+  }
 }
